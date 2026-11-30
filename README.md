@@ -28,6 +28,8 @@
 
 필수 이론과 자율 이수 과정의 전체 방향은 [커리큘럼](00_Planning/Curriculum.md)에서 확인할 수 있습니다. 주차별 교육 내용과 제작 범위는 [2주차](01_Education_Proposal/Week02.md), [3주차](01_Education_Proposal/Week03.md), [4주차](01_Education_Proposal/Week04.md) 교육자료 형식안을 참고합니다.
 
+- [자율 이수 교육과정 방향성 제안](01_Education_Proposal/Self_Paced/README.md)
+
 ## 4. 실습 프로젝트 운영 방향
 
 [공통 실습 프로젝트](04_Practice_Project/README.md)에 정리한 Unity 타워 디펜스 예제를 2\~4주차 실습으로 확장하는 방향을 제안합니다.
