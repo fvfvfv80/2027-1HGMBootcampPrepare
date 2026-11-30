@@ -26,17 +26,7 @@
 
 ## 3. 교육과정
 
-### 필수 이론 교육
-
-| 주차  | 교육 주제              | 실습 방향                |
-| --- | ------------------ | -------------------- |
-| 2주차 | 게임 개발 협업 및 프로젝트 분석 | 기존 프로젝트 분석 및 오류 수정   |
-| 3주차 | 게임 시스템 구조 및 디자인 패턴 | 기존 시스템 리팩터링          |
-| 4주차 | 게임 기능 개발 및 확장      | 신규 기능 개발 및 사용 가이드 작성 |
-
-### 자율 이수 교육
-
-5\~10주차 중 자율적으로 수강하는 약 3\~4주 분량의 필수 과정입니다. 운영 방향과 논의 사항은 [전체 커리큘럼](00_Planning/Curriculum.md)에서 관리합니다.
+필수 이론과 자율 이수 과정의 전체 방향은 [커리큘럼](00_Planning/Curriculum.md)에서 확인할 수 있습니다. 주차별 교육 내용과 제작 범위는 [2주차](01_Education_Proposal/Week02.md), [3주차](01_Education_Proposal/Week03.md), [4주차](01_Education_Proposal/Week04.md) 교육자료 형식안을 참고합니다.
 
 ## 4. 실습 프로젝트 운영 방향
 
@@ -46,28 +36,23 @@
 
 외부 교육자료 및 소스 코드의 이용 허가와 라이선스 확인 후 실습 프로젝트를 확정합니다.
 
-## 5. 저장소 구성
+## 5. 문서 관리 기준
 
-| 디렉터리                   | 역할                 |
-| ---------------------- | ------------------ |
-| 00_Planning            | 커리큘럼, 기획 결정, 준비 현황 |
-| 01_Education_Proposal  | 주차별 교육자료 형식안       |
-| 02_Learning_Materials  | 실제 교육자료            |
-| 03_Assignments         | 교육생에게 제공할 과제 명세    |
-| 04_Practice_Project    | 실습 프로젝트 관리 및 분석    |
-| 05_Mentor_Only         | 멘토용 검수 기준 및 기준 구현  |
-| 06_Templates           | 교육 및 개발 업무 공통 양식   |
+| 관리 항목 | 기준 문서 및 디렉터리 |
+| --- | --- |
+| 전체 교육 방향 및 주차별 구성 | [00_Planning/Curriculum.md](00_Planning/Curriculum.md) |
+| 교육 기획 결정 및 변경 이력 | [00_Planning/Decision_Log.md](00_Planning/Decision_Log.md) |
+| 교육 준비 범위 및 진행 현황 | [00_Planning/Preparation_Checklist.md](00_Planning/Preparation_Checklist.md) |
+| 주차별 교육 내용 및 제작 범위 | [01_Education_Proposal/](01_Education_Proposal/) |
+| 실제 교육생용 강의자료 | [02_Learning_Materials/](02_Learning_Materials/) |
+| 실제 과제 요구사항 및 공개 통과 기준 | [03_Assignments/](03_Assignments/) |
+| 실습 프로젝트 분석 및 관리 | [04_Practice_Project/](04_Practice_Project/) |
+| 평가 원칙 및 상세 검수 방법 | [05_Mentor_Only/](05_Mentor_Only/) |
+| 공통 문서 작성 양식 | [06_Templates/](06_Templates/) |
 
-## 6. 주요 문서
+각 정보는 표에 지정된 기준 문서나 디렉터리에서 관리합니다. 다른 문서에서 같은 정보가 필요하면 기준 문서로 연결합니다.
 
-- [전체 커리큘럼](00_Planning/Curriculum.md)
-- [교육 준비 체크리스트](00_Planning/Preparation_Checklist.md)
-- [기획 결정 기록](00_Planning/Decision_Log.md)
-- [2주차 교육자료 형식안](01_Education_Proposal/Week02.md)
-- [3주차 교육자료 형식안](01_Education_Proposal/Week03.md)
-- [4주차 교육자료 형식안](01_Education_Proposal/Week04.md)
-
-## 7. 문서 관리 기준
+### 문서 상태
 
 - DRAFT: 작성 중인 초안
 - PROPOSED: 멘토 논의를 위해 제안된 상태
@@ -75,11 +60,32 @@
 - CONFIRMED: 멘토 간 합의가 완료된 상태
 - DEFERRED: 추후 논의하기 위해 보류된 상태
 
-교육자료 형식안이 확정되기 전까지 실제 교육 내용과 과제 요구사항은 변경될 수 있습니다.
+현재 커리큘럼과 2\~4주차 교육자료 형식안은 멘토 논의를 위한 제안입니다.
 
-주요 변경 사항과 결정 근거는 [기획 결정 기록](00_Planning/Decision_Log.md)에 기록합니다.
+## 6. 교육자료 제작 가이드라인
 
-## 8. 접근 및 자료 배포
+### 교육 기획
+
+1. [커리큘럼](00_Planning/Curriculum.md)에서 전체 방향을 확인하고 [주차별 교육자료 형식안](01_Education_Proposal/)을 검토합니다.
+2. 멘토 간 논의로 교육 주제, 학습목표, 과제 방향을 정합니다.
+3. 합의한 내용을 커리큘럼과 해당 주차 형식안에 반영하고, 주요 결정과 이유를 [기획 결정 기록](00_Planning/Decision_Log.md)에 남깁니다.
+
+### 교육자료 제작
+
+1. 주차별 교육 내용과 제작 범위를 정리할 때는 [형식안 양식](06_Templates/Education_Proposal.md)을 사용합니다.
+2. 검토한 형식안을 바탕으로 [강의자료 양식](06_Templates/Learning_Material.md)을 활용해 실제 강의를 작성하고 [교육자료 디렉터리](02_Learning_Materials/)에 둡니다.
+3. 실제 과제 명세는 [과제 양식](06_Templates/Assignment.md)을 활용해 작성하고 [과제 디렉터리](03_Assignments/)에 둡니다.
+
+### 교육자료 검수
+
+1. 강의자료와 실습이 주차별 학습목표에 맞는지 확인합니다.
+2. 교육생과 같은 환경에서 실습 프로젝트를 실행하고 과제 수행 절차를 검증합니다.
+3. 공개 통과 기준으로 과제 요구사항 충족 여부를 일관되게 판정할 수 있는지 확인합니다.
+4. 검수 결과를 반영한 뒤 교육생에게 제공할 자료를 확정합니다.
+
+준비용 저장소의 Issue 등록, 브랜치 전략, PR 작성, 작업보드 운영은 멘토가 필요에 따라 정합니다.
+
+## 7. 접근 및 자료 배포
 
 본 저장소는 멘토 전용 작업 공간으로 운영하는 것을 제안합니다.
 
