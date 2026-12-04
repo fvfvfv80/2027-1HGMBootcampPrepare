@@ -20,7 +20,7 @@
 | DEC-006 | 개발 문서 작성   | 3주차 확장 가이드, 4주차 사용 가이드              | PROPOSED  |
 | DEC-007 | 협업 교육      | GitHub Issue, PR, Review 및 주간 진행 보고 | PROPOSED  |
 | DEC-008 | 외부 소스 이용   | 라이선스 및 제작자 허가 확인 후 사용               | REVIEWING |
-| DEC-009 | 자율 이수 과정   | [방향성 초안](../01_Education_Proposal/Self_Paced/README.md) 작성. AI 활용 게임 개발과 게임 아키텍처 심화를 후보로 제안하며 과제·평가 방식은 논의 예정 | PROPOSED |
+| DEC-009 | 자율 이수 과정   | [형식안 제안](../01_Education_Proposal/Self_Paced/README.md)에 5주차 3D 에셋 활용과 6\~7주차 UI 연속 실습을 추가했다. 스킬 시스템 과제는 별도 후보로, AI 활용과 프로젝트 단위 구조 심화는 후속 교육 후보로 유지한다. 과제·평가 방식은 논의 예정이다. | PROPOSED |
 | DEC-010 | AI 사용 정책   | 추후 논의                               | DEFERRED  |
 | DEC-011 | 이전 과제 미통과자 | 멘토 기준 프로젝트를 통한 후속 과제 진행             | PROPOSED  |
 
